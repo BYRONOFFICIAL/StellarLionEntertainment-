@@ -1,0 +1,7 @@
+SLE NETWORK WEBSITE: ALL HTML FILES (data as of 1 January 2027)
+
+Every version is ONE self-contained HTML file.
+1 Google Sites paste code: paste into Insert > Embed > Embed code.
+2 Hosting file: index.html for Netlify Drop or any host, then Insert > Embed > By URL.
+3 GitHub Pages files: upload index.html and .nojekyll to a public repository and turn on Pages.
+4 Iframe embed code: snippet for embedding your hosted address elsewhere.
